@@ -1,0 +1,144 @@
+body {
+  background: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=2070') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.background-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  border-radius: 10px !important;
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 30px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn.editar { 
+  color: #0dcaf0; 
+  background: rgba(13, 202, 240, 0.1); 
+  border: 1px solid #0dcaf0; 
+  border-radius: 20px; 
+  font-size: 0.85rem; 
+  padding: 5px 15px;
+  transition: all 0.3s ease;
+}
+
+.btn.editar:hover {
+  background: #0dcaf0;
+  color: #000;
+  box-shadow: 0 0 10px rgba(13, 202, 240, 0.6);
+}
+
+.btn.eliminar { 
+  color: #ff4d4d; 
+  background: rgba(255, 77, 77, 0.1);
+  border: 1px solid #ff4d4d; 
+  border-radius: 20px; 
+  font-size: 0.85rem; 
+  padding: 5px 15px;
+  transition: all 0.3s ease;
+}
+
+.btn.eliminar:hover {
+  background: #ff4d4d;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 77, 77, 0.6);
+}
+
+.inp {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  width: 100%;
+}
+
+.inp:focus {
+  outline: none;
+  border-bottom: 1px solid white;
+}
+
+
+table.table, .table thead, .table tbody, .table tr, .table th, .table td {
+  background-color: transparent !important;
+  color: white !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.inp {
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+  color: white !important;
+  width: 100%;
+  padding: 5px;
+}
+
+.inp:focus {
+  outline: none;
+  border-bottom: 1px solid #0dcaf0 !important; 
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+div:where(.swal2-container) div:where(.swal2-popup) {
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(15px) !important;
+  -webkit-backdrop-filter: blur(15px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 20px !important;
+  color: white !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+}
+
+div:where(.swal2-container) .swal2-title, 
+div:where(.swal2-container) .swal2-html-container {
+  color: white !important;
+}
+
+div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm {
+  background-color: rgba(13, 202, 240, 0.2) !important;
+  border: 1px solid #0dcaf0 !important;
+  color: #0dcaf0 !important;
+  border-radius: 20px !important;
+}
+
+div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel {
+  background-color: rgba(255, 77, 77, 0.2) !important;
+  border: 1px solid #ff4d4d !important;
+  color: #ff4d4d !important;
+  border-radius: 20px !important;
+}
